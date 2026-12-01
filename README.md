@@ -17,6 +17,10 @@ I'm a self-taught passionate FrontEnd developer from Saint Petersburg 🇷🇺
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="32" alt="React">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GraphQL-Dark.svg" width="32" alt="GraphQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="32" alt="Node.js">
+  <img src="./microservices.svg" width="32" alt="Microservices" title="Microservices">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" width="32" alt="Kubernetes" title="Kubernetes">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg" width="32" alt="AWS" title="Amazon Web Services">
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GCP-Dark.svg" width="32" alt="Google Cloud" title="Google Cloud">
 </p>  
 
 ![Most used languages](https://github-stats-extended.vercel.app/api/top-langs?username=sashka0264&layout=compact&theme=github_dark_dimmed&hide_border=true)
