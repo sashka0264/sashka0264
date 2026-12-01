@@ -19,13 +19,3 @@ I'm a self-taught passionate FrontEnd developer from Saint Petersburg 🇷🇺
 
 | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=sashka0264&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Anurag's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=sashka0264&layout=compact&theme=buefy&hide_border=true" /></a> |
 | ------------- | ------------- |
-
-#### Top Repositories
-
-
-<a href="https://github.com/sashka0264/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sashka0264&repo=github-readme-stats&theme=buefy" />
-</a>
-<a href="https://github.com/sashka0264/sashka0264.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=sashka0264&repo=anuraghazra.github.io&theme=buefy" />
-</a>
